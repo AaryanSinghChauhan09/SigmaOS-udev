@@ -1,0 +1,25 @@
+# ---
+# schema: .sigmaos-component JSON schema
+# ---
+
+[component]
+name = "SigmaOS-udev"
+kind = "system"
+version = "0.1.0"
+format = "source"
+id = "SigmaOS-udev"
+license = "GPL-3.0-or-later"
+description = "udev device manager daemon placeholder: device event processing, rules, persistent naming"
+
+[component.metadata]
+category = "system"
+branch = "main"
+
+[contract]
+provides = ["udev", "sigmaos-udev"]
+depends_on = []
+
+[maturity]
+status = "Placeholder"
+test_evidence = "Repository initialized; implementation pending"
+next_milestone = "Device event processing and udev rules engine"
