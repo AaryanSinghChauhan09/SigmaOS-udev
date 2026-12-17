@@ -1,12 +1,18 @@
 # SigmaOS-udev
 
-Placeholder repository for the SigmaOS `udev`-class device manager daemon:
-device event processing, udev rules, and persistent device naming.
+SigmaOS device event processor, rules engine, and persistent device naming CLI (`#![forbid(unsafe_code)]`, `GPL-3.0-or-later`).
 
-**Status:** implementation pending. This repository currently carries only
-the component contract; no working code yet.
+## Features
 
-## See Also
+- `parse-uevent [--json] <file|->`: parses and validates kernel `ACTION`/`DEVPATH`/`SUBSYSTEM`/`DEVNAME`/`SEQNUM` uevents, rejecting path traversal.
+- `check-rules <rules-file>`: parses and validates udev rule syntax (`==`, `!=`, `=`, `+=`, `ENV{...}`, `%k`, `$env{...}`).
+- `eval --rules <rules-file> [--json] <uevent-file|->`: evaluates rules against a uevent to compute persistent device name, symlinks, owner/group/mode, and environment.
 
-- [SigmaOS Meta](https://github.com/AaryanSinghChauhan09/SigmaOS-meta) — fleet registry
-- SigmaOS device stack components in the [component registry](https://github.com/AaryanSinghChauhan09/SigmaOS-meta/blob/main/COMPONENTS.toml)
+## Verification
+
+```sh
+cargo fmt --all -- --check
+cargo clippy --all-targets --all-features -- -D warnings
+cargo build
+cargo test
+```

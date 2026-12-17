@@ -9,7 +9,7 @@ version = "0.1.0"
 format = "source"
 id = "SigmaOS-udev"
 license = "GPL-3.0-or-later"
-description = "udev device manager daemon placeholder: device event processing, rules, persistent naming"
+description = "SigmaOS device event processor, udev rules engine, and persistent device naming CLI"
 
 [component.metadata]
 category = "system"
@@ -20,6 +20,6 @@ provides = ["udev", "sigmaos-udev"]
 depends_on = []
 
 [maturity]
-status = "Placeholder"
-test_evidence = "Repository initialized; implementation pending"
-next_milestone = "Device event processing and udev rules engine"
+status = "Implemented"
+test_evidence = "cargo test (3 unit + 2 CLI integration tests), clippy -D warnings, fmt --check pass"
+next_milestone = "Netlink uevent socket listener and hwdb modalias matching"
