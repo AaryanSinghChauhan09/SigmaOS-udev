@@ -1,6 +1,6 @@
 ---
 name: sigmaos-udev-maintenance
-description: Maintain SigmaOS-udev (system): SigmaOS device event processor, udev rules engine, and persistent device naming CLI
+description: "Maintain SigmaOS-udev (system): SigmaOS device event processor, udev rules engine, and persistent device naming CLI"
 ---
 
 # SigmaOS-udev Maintenance & Parity Skill
