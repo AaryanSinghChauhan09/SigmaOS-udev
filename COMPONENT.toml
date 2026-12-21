@@ -16,7 +16,7 @@ category = "system"
 branch = "main"
 
 [contract]
-provides = ["udev", "sigmaos-udev"]
+provides = ["sigmaos-udev"]
 depends_on = []
 
 [maturity]
