@@ -8,7 +8,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-udev
 - **Description:** SigmaOS device event processor, udev rules engine, and persistent device naming CLI
-- **Implementation:** Rust crate — 2 source file(s), ~598 LOC
+- **Implementation:** Rust — 3 source file(s), ~663 LOC + 1 shell script(s), ~78 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 1
 - **Last commit:** docs: sync AGENTS.md skills and add missing wiki Home.md (2026-12-20)
