@@ -6,7 +6,7 @@ SigmaOS device event processor, udev rules engine, and persistent device naming 
 
 SigmaOS-udev is a SigmaOS component. **Kind:** system · **Category:** system
 
-**Provides:** `udev` `sigmaos-udev`
+**Provides:** `sigmaos-udev`
 
 **Depends on:** (none)
 
