@@ -11,7 +11,7 @@
 
 ## 2. Connections
 
-- **Provides:** `udev`, `sigmaos-udev`
+- **Provides:** `sigmaos-udev`
 - **Depends On:** None declared
 
 ## 3. AI Agent Rules & Competitor Parity
