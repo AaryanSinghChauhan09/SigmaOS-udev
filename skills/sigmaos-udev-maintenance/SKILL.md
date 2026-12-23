@@ -20,7 +20,7 @@ Use this skill whenever modifying `SigmaOS-udev` code, tests, manifests, or docu
 | **Language** | unknown |
 | **License** | GPL-3.0-or-later |
 | **Tier** | Not declared in COMPONENT.toml |
-| **Provides** | "udev", "sigmaos-udev" |
+| **Provides** | "sigmaos-udev" |
 | **Depends on** | None declared |
 
 ## 2. Current Status
