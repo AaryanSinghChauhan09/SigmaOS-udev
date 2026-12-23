@@ -8,6 +8,7 @@ kind = "system"
 version = "0.1.0"
 format = "source"
 id = "SigmaOS-udev"
+language = "rust"
 license = "GPL-3.0-or-later"
 description = "SigmaOS device event processor, udev rules engine, and persistent device naming CLI"
 
