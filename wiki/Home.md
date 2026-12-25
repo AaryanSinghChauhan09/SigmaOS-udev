@@ -4,7 +4,7 @@ udev device manager daemon placeholder: device event processing, rules, persiste
 
 ## Overview
 
-`SigmaOS-udev` — SigmaOS device event processor, udev rules engine, and persistent device naming CLI. It follows the fleet-wide
+`SigmaOS-udev` — Device event processor, udev rules engine, and persistent device naming CLI. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 

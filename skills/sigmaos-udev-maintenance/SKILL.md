@@ -13,7 +13,7 @@ Use this skill whenever modifying `SigmaOS-udev` code, tests, manifests, or docu
 |-------|-------|
 | **Name** | `SigmaOS-udev` |
 | **Kebab** | `udev` |
-| **Description** | SigmaOS device event processor, udev rules engine, and persistent device naming CLI |
+| **Description** | Device event processor, udev rules engine, and persistent device naming CLI |
 | **Version** | 0.1.0 |
 | **Kind** | system |
 | **Category** | system |

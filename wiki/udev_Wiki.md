@@ -1,6 +1,6 @@
 # SigmaOS-udev Component Wiki
 
-SigmaOS device event processor, udev rules engine, and persistent device naming CLI
+Device event processor, udev rules engine, and persistent device naming CLI
 
 ## Overview
 

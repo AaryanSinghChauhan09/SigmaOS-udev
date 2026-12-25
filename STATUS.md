@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS device event processor, udev rules engine, and persistent device naming CLI
+- **Description:** Device event processor, udev rules engine, and persistent device naming CLI
 - **Category / Domain:** `system` (Kernel, Bootloader & Hardware Abstraction)
 - **Primary Language:** `Rust` · **Source Files:** 2 (558 non-empty LOC) · **Dedicated Test Files:** 1
 - **Rust Safety Guard (`#![forbid(unsafe_code)]`):** Yes
