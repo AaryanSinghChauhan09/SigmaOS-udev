@@ -3,6 +3,7 @@ name = "sigmaos-udev"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
+repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-udev"
 description = "Device event processor, udev rules engine, and persistent device naming CLI"
 
 [dependencies]
