@@ -2,8 +2,8 @@
 
 ## Status
 
-Placeholder repository — implementation pending. Do not treat any file here
-as a working implementation.
+Implemented: uevent parser, rules engine, persistent device naming
+(`src/lib.rs`), CLI (`src/main.rs`), and integration tests (`tests/cli.rs`).
 
 ## Rules
 
